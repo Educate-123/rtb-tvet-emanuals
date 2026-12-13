@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Extinguishers for electrical fires</title>
+  <desc id="d">Three extinguishers. Water is crossed out because it conducts electricity. Carbon dioxide and dry powder are ticked as suitable for electrical fires. A note says to always read the label.</desc>
+  <rect width="800" height="380" fill="#ffffff"/>
+  <text x="400" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2933">Electrical fire: choose the right extinguisher</text>
+
+  <!-- Water -->
+  <g>
+    <rect x="45" y="52" width="210" height="246" rx="14" fill="#fdecea" stroke="#c62828" stroke-width="2.5"/>
+    <path d="M140 96 h20 v14 h-20 Z" fill="#37474f"/>
+    <path d="M136 98 h-26 l-6 -8" fill="none" stroke="#37474f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M160 102 C 190 102, 196 140, 186 180" fill="none" stroke="#263238" stroke-width="5" stroke-linecap="round"/>
+    <rect x="120" y="108" width="60" height="150" rx="22" fill="#c62828"/>
+    <rect x="126" y="150" width="48" height="42" rx="4" fill="#ffffff"/>
+    <text x="150" y="176" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2933">WATER</text>
+    <circle cx="222" cy="86" r="22" fill="#c62828"/>
+    <path d="M212 76 l20 20 M232 76 l-20 20" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <text x="150" y="282" text-anchor="middle" font-size="16" font-weight="bold" fill="#c62828">NEVER on live equipment</text>
+  </g>
+  <text x="150" y="322" text-anchor="middle" font-size="13" fill="#1f2933">Water conducts electricity —</text>
+  <text x="150" y="340" text-anchor="middle" font-size="13" fill="#1f2933">you could get a shock.</text>
+
+  <!-- CO2 -->
+  <g>
+    <rect x="295" y="52" width="210" height="246" rx="14" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+    <path d="M390 96 h20 v14 h-20 Z" fill="#37474f"/>
+    <path d="M386 98 h-26 l-6 -8" fill="none" stroke="#37474f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M410 102 C 438 102, 446 128, 444 150" fill="none" stroke="#263238" stroke-width="5" stroke-linecap="round"/>
+    <polygon points="436,150 452,150 462,184 426,184" fill="#263238"/>
+    <rect x="370" y="108" width="60" height="150" rx="22" fill="#c62828"/>
+    <rect x="376" y="150" width="48" height="42" rx="4" fill="#ffffff"/>
+    <text x="400" y="176" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2933">CO₂</text>
+    <circle cx="472" cy="86" r="22" fill="#2e7d32"/>
+    <path d="M461 86 l8 8 l14 -16" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="400" y="282" text-anchor="middle" font-size="16" font-weight="bold" fill="#2e7d32">Suitable</text>
+  </g>
+  <text x="400" y="322" text-anchor="middle" font-size="13" fill="#1f2933">Carbon dioxide gas — leaves</text>
+  <text x="400" y="340" text-anchor="middle" font-size="13" fill="#1f2933">no residue on equipment.</text>
+
+  <!-- Dry powder -->
+  <g>
+    <rect x="545" y="52" width="210" height="246" rx="14" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+    <path d="M640 96 h20 v14 h-20 Z" fill="#37474f"/>
+    <path d="M636 98 h-26 l-6 -8" fill="none" stroke="#37474f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M660 102 C 690 102, 696 140, 686 180" fill="none" stroke="#263238" stroke-width="5" stroke-linecap="round"/>
+    <rect x="620" y="108" width="60" height="150" rx="22" fill="#c62828"/>
+    <rect x="626" y="150" width="48" height="42" rx="4" fill="#ffffff"/>
+    <text x="650" y="168" text-anchor="middle" font-size="10" font-weight="bold" fill="#1f2933">DRY</text>
+    <text x="650" y="183" text-anchor="middle" font-size="10" font-weight="bold" fill="#1f2933">POWDER</text>
+    <circle cx="722" cy="86" r="22" fill="#2e7d32"/>
+    <path d="M711 86 l8 8 l14 -16" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="650" y="282" text-anchor="middle" font-size="16" font-weight="bold" fill="#2e7d32">Suitable</text>
+  </g>
+  <text x="650" y="322" text-anchor="middle" font-size="13" fill="#1f2933">Works, but leaves a powder</text>
+  <text x="650" y="340" text-anchor="middle" font-size="13" fill="#1f2933">that must be cleaned up.</text>
+
+  <text x="400" y="370" text-anchor="middle" font-size="13" font-style="italic" fill="#52606d">Colours and class letters differ between countries: always read the label. Large fire? Leave, raise the alarm, call 112.</text>
+</svg>
