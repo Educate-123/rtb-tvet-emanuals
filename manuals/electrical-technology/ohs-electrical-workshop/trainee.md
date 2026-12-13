@@ -91,6 +91,8 @@ The cable is the same in both cases. What changes the risk is the situation and 
 | **Chemical**   | Cleaning solvents, battery acid, fumes from soldering |
 | **Ergonomic**  | Lifting heavy cable drums, awkward working positions |
 
+![Four types of safety sign: a yellow warning triangle for danger of electricity, a blue mandatory circle for eye protection, a red prohibition circle for do not switch on, and a green safe-condition square for first aid](media/safety-signs.svg)
+
 **How electricity harms the body**
 
 {{1}}
@@ -209,6 +211,8 @@ use PPE to protect against what remains.
 | Hard hat | Falling objects, head impact | Site work, work under installations |
 | Ear protection | Noise | Grinding, chasing walls |
 
+![A trainee wearing a hard hat, safety glasses, ear protection, non-synthetic overalls, insulated gloves and safety shoes, with a reminder to remove rings, watches, bracelets and chains](media/ppe.svg)
+
 > ⚠️ **Safety:** Remove rings, watches, metal bracelets and chains before
 > electrical work. Metal conducts electricity and can cause severe burns.
 
@@ -263,14 +267,7 @@ A glove with a tiny hole gives no protection at all. Always inspect, every time.
 **Never assume a circuit is dead. Prove it.** Safe isolation makes sure no one
 can switch the supply back on while you are working.
 
-```ascii
- 1 IDENTIFY       2 SWITCH OFF      3 ISOLATE &        4 PROVE THE       5 TEST       6 PROVE THE
- the circuit  --> the supply   -->  LOCK + TAG    -->  TESTER works -->  circuit -->  TESTER again
-                                    (your own lock)    on known source   is dead      (still works)
-                                                                                          |
-                                                                                          v
-                                                                                 7 START WORK
-```
+![Safe isolation in seven steps: identify the circuit, switch off, lock and tag with your own padlock, prove the tester on a proving unit, test that the circuit is dead, prove the tester again, then start work](media/safe-isolation.svg)
 
 {{1}}
 **Step 1 – Identify** the correct circuit from the distribution board and drawings.
@@ -349,6 +346,8 @@ step, in order.
 
 ### 4.1 Electric shock: what to do
 
+![Wrong: a rescuer grabbing a person stuck to a live cable, crossed out. Right: the supply is switched off, and a rescuer standing on a dry mat separates the person from the supply with a dry wooden handle](media/shock-rescue.svg)
+
 {{1}}
 **1. DO NOT touch the person** while they may still be in contact with the
 supply — you could become a second victim.
@@ -391,6 +390,8 @@ The first rule is the hardest. Your instinct is to grab the person. Do not. Swit
   dioxide)** or **dry powder**. Check the label on the extinguisher.
 * If the fire is large or spreading: **leave**, raise the alarm, and call
   emergency services.
+
+![Three extinguishers: water is crossed out because it conducts electricity; carbon dioxide and dry powder are marked suitable for electrical fires](media/extinguishers.svg)
 
 > 💡 **Tip:** Extinguisher colour codes and class letters differ between
 > countries. Always read the label on the extinguisher, and learn what the
