@@ -11,7 +11,7 @@ comment:  Open, interactive trainer and trainee e-manuals for Rwanda's TVET
 logo:     https://raw.githubusercontent.com/LiaScript/LiaScript/master/badges/course.svg
 -->
 
-[![LiaScript](https://raw.githubusercontent.com/LiaScript/LiaScript/master/badges/course.svg)](https://liascript.github.io/course/?https://raw.githubusercontent.com/YOUR-GITHUB-ACCOUNT/rtb-tvet-emanuals/main/README.md)
+[![LiaScript](https://raw.githubusercontent.com/LiaScript/LiaScript/master/badges/course.svg)](https://liascript.github.io/course/?https://raw.githubusercontent.com/Educate-123/rtb-tvet-emanuals/main/README.md)
 
 # RTB TVET E-Manuals Platform
 
@@ -61,7 +61,7 @@ Click a manual to open it in LiaScript.
 <!-- data-type="none" -->
 | Sector              | Trade / Qualification        | Module                                          | Trainee manual | Trainer manual | Status          |
 | ------------------- | ---------------------------- | ----------------------------------------------- | -------------- | -------------- | --------------- |
-| Energy              | Electrical Technology (L3)   | Apply Occupational Health & Safety in the Electrical Workshop | [Open](https://liascript.github.io/course/?https://raw.githubusercontent.com/YOUR-GITHUB-ACCOUNT/rtb-tvet-emanuals/main/manuals/electrical-technology/ohs-electrical-workshop/trainee.md) | [Open](https://liascript.github.io/course/?https://raw.githubusercontent.com/YOUR-GITHUB-ACCOUNT/rtb-tvet-emanuals/main/manuals/electrical-technology/ohs-electrical-workshop/trainer.md) | Sample – awaiting validation |
+| Energy              | Electrical Technology (L3)   | Apply Occupational Health & Safety in the Electrical Workshop | [Open](https://liascript.github.io/course/?https://raw.githubusercontent.com/Educate-123/rtb-tvet-emanuals/main/manuals/electrical-technology/ohs-electrical-workshop/trainee.md) | [Open](https://liascript.github.io/course/?https://raw.githubusercontent.com/Educate-123/rtb-tvet-emanuals/main/manuals/electrical-technology/ohs-electrical-workshop/trainer.md) | Sample – awaiting validation |
 | _…_                 | _…_                          | _Add new modules here_                          |                |                | Planned         |
 
 > **Note:** The sample module shows what a finished e-manual looks like. Its
@@ -93,7 +93,7 @@ Click a manual to open it in LiaScript.
 Once a manual has been opened while connected, LiaScript stores it in the
 browser, so it can usually be reopened without internet on the same device.
 For schools with no connection, manuals can also be exported as standalone
-packages (see the [User guide](https://liascript.github.io/course/?https://raw.githubusercontent.com/YOUR-GITHUB-ACCOUNT/rtb-tvet-emanuals/main/guides/user-guide.md)).
+packages (see the [User guide](https://liascript.github.io/course/?https://raw.githubusercontent.com/Educate-123/rtb-tvet-emanuals/main/guides/user-guide.md)).
 
 **In RTB's LMS**
 
@@ -104,11 +104,11 @@ can be uploaded to RTB's learning management system (for example Moodle).
 
 | Guide                                                                                                                                          | Who it is for                                      |
 | ---------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| [Author guide](https://liascript.github.io/course/?https://raw.githubusercontent.com/YOUR-GITHUB-ACCOUNT/rtb-tvet-emanuals/main/guides/author-guide.md) | Consultants and teachers who write manuals         |
-| [Quality assurance & validation](https://liascript.github.io/course/?https://raw.githubusercontent.com/YOUR-GITHUB-ACCOUNT/rtb-tvet-emanuals/main/guides/quality-assurance.md) | RTB staff, subject experts, validation workshops   |
-| [User guide](https://liascript.github.io/course/?https://raw.githubusercontent.com/YOUR-GITHUB-ACCOUNT/rtb-tvet-emanuals/main/guides/user-guide.md) | Trainers, trainees, school ICT staff               |
-| [Trainee manual template](https://liascript.github.io/LiveEditor/?/show/file/https://raw.githubusercontent.com/YOUR-GITHUB-ACCOUNT/rtb-tvet-emanuals/main/templates/trainee-manual-template.md) | Start here for a new trainee manual |
-| [Trainer manual template](https://liascript.github.io/LiveEditor/?/show/file/https://raw.githubusercontent.com/YOUR-GITHUB-ACCOUNT/rtb-tvet-emanuals/main/templates/trainer-manual-template.md) | Start here for a new trainer manual |
+| [Author guide](https://liascript.github.io/course/?https://raw.githubusercontent.com/Educate-123/rtb-tvet-emanuals/main/guides/author-guide.md) | Consultants and teachers who write manuals         |
+| [Quality assurance & validation](https://liascript.github.io/course/?https://raw.githubusercontent.com/Educate-123/rtb-tvet-emanuals/main/guides/quality-assurance.md) | RTB staff, subject experts, validation workshops   |
+| [User guide](https://liascript.github.io/course/?https://raw.githubusercontent.com/Educate-123/rtb-tvet-emanuals/main/guides/user-guide.md) | Trainers, trainees, school ICT staff               |
+| [Trainee manual template](https://liascript.github.io/LiveEditor/?/show/file/https://raw.githubusercontent.com/Educate-123/rtb-tvet-emanuals/main/templates/trainee-manual-template.md) | Start here for a new trainee manual |
+| [Trainer manual template](https://liascript.github.io/LiveEditor/?/show/file/https://raw.githubusercontent.com/Educate-123/rtb-tvet-emanuals/main/templates/trainer-manual-template.md) | Start here for a new trainer manual |
 
 ### How the platform works
 
