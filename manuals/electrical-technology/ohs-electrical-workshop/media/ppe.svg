@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">PPE for the electrical workshop</title>
+  <desc id="d">A trainee wearing a hard hat, safety glasses, ear protection, non-synthetic overalls, insulated gloves and safety shoes, with labels for each item and a reminder to remove rings, watches, bracelets and chains.</desc>
+  <rect width="800" height="500" fill="#ffffff"/>
+  <text x="400" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2933">Personal protective equipment (PPE)</text>
+
+  <!-- Figure -->
+  <g>
+    <!-- legs -->
+    <rect x="356" y="290" width="40" height="150" rx="10" fill="#2f5d8a"/>
+    <rect x="404" y="290" width="40" height="150" rx="10" fill="#2f5d8a"/>
+    <!-- shoes -->
+    <rect x="344" y="432" width="56" height="26" rx="11" fill="#263238"/>
+    <rect x="400" y="432" width="56" height="26" rx="11" fill="#263238"/>
+    <rect x="344" y="452" width="56" height="8" rx="3" fill="#8d6e63"/>
+    <rect x="400" y="452" width="56" height="8" rx="3" fill="#8d6e63"/>
+    <!-- arms -->
+    <rect x="316" y="152" width="32" height="128" rx="15" fill="#2f5d8a"/>
+    <rect x="452" y="152" width="32" height="128" rx="15" fill="#2f5d8a"/>
+    <!-- torso -->
+    <rect x="348" y="146" width="104" height="156" rx="20" fill="#2f5d8a"/>
+    <line x1="400" y1="152" x2="400" y2="296" stroke="#244a6e" stroke-width="3"/>
+    <rect x="364" y="180" width="26" height="20" rx="3" fill="none" stroke="#244a6e" stroke-width="3"/>
+    <!-- gloves -->
+    <rect x="314" y="272" width="36" height="44" rx="12" fill="#f57c00"/>
+    <rect x="450" y="272" width="36" height="44" rx="12" fill="#f57c00"/>
+    <!-- neck and head -->
+    <rect x="388" y="128" width="24" height="22" fill="#8d5a3b"/>
+    <circle cx="400" cy="104" r="36" fill="#8d5a3b"/>
+    <!-- ear protection -->
+    <rect x="356" y="94" width="14" height="28" rx="6" fill="#c62828"/>
+    <rect x="430" y="94" width="14" height="28" rx="6" fill="#c62828"/>
+    <!-- hard hat -->
+    <path d="M362 92 Q364 50 400 48 Q436 50 438 92 Z" fill="#f9c400" stroke="#c49a00" stroke-width="2"/>
+    <rect x="352" y="86" width="96" height="10" rx="5" fill="#f9c400" stroke="#c49a00" stroke-width="2"/>
+    <!-- safety glasses -->
+    <rect x="373" y="102" width="24" height="15" rx="5" fill="#bfe3f2" stroke="#1f2933" stroke-width="2.5"/>
+    <rect x="403" y="102" width="24" height="15" rx="5" fill="#bfe3f2" stroke="#1f2933" stroke-width="2.5"/>
+    <line x1="397" y1="108" x2="403" y2="108" stroke="#1f2933" stroke-width="2.5"/>
+  </g>
+
+  <!-- Leader lines -->
+  <g stroke="#52606d" stroke-width="1.5" fill="none">
+    <polyline points="380,60 300,60"/>
+    <polyline points="358,112 300,150"/>
+    <polyline points="322,296 300,296"/>
+    <polyline points="427,110 500,90"/>
+    <polyline points="452,220 500,220"/>
+    <polyline points="456,446 500,446"/>
+  </g>
+  <g fill="#52606d">
+    <circle cx="380" cy="60" r="3"/><circle cx="358" cy="112" r="3"/><circle cx="322" cy="296" r="3"/>
+    <circle cx="427" cy="110" r="3"/><circle cx="452" cy="220" r="3"/><circle cx="456" cy="446" r="3"/>
+  </g>
+
+  <!-- Left labels -->
+  <g font-size="15" fill="#1f2933" text-anchor="end">
+    <text x="294" y="58" font-weight="bold">Hard hat</text>
+    <text x="294" y="76" font-size="13" fill="#52606d">falling objects, head impact</text>
+    <text x="294" y="148" font-weight="bold">Ear protection</text>
+    <text x="294" y="166" font-size="13" fill="#52606d">noise: grinding, chasing walls</text>
+    <text x="294" y="290" font-weight="bold">Insulated gloves</text>
+    <text x="294" y="308" font-size="13" fill="#52606d">rated for the voltage —</text>
+    <text x="294" y="324" font-size="13" fill="#52606d">inspect before every use</text>
+  </g>
+
+  <!-- Right labels -->
+  <g font-size="15" fill="#1f2933">
+    <text x="506" y="86" font-weight="bold">Safety glasses / face shield</text>
+    <text x="506" y="104" font-size="13" fill="#52606d">flying particles, arc flash</text>
+    <text x="506" y="216" font-weight="bold">Overalls (non-synthetic)</text>
+    <text x="506" y="234" font-size="13" fill="#52606d">burns from arcs and sparks</text>
+    <text x="506" y="442" font-weight="bold">Safety shoes</text>
+    <text x="506" y="460" font-size="13" fill="#52606d">insulating soles, falling objects</text>
+  </g>
+
+  <!-- Remove jewellery box -->
+  <g>
+    <rect x="40" y="370" width="262" height="96" rx="12" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+    <circle cx="84" cy="418" r="17" fill="none" stroke="#b8860b" stroke-width="6"/>
+    <circle cx="84" cy="418" r="26" fill="none" stroke="#c62828" stroke-width="4"/>
+    <line x1="66" y1="400" x2="102" y2="436" stroke="#c62828" stroke-width="4"/>
+    <text x="122" y="404" font-size="15" font-weight="bold" fill="#c62828">Remove first:</text>
+    <text x="122" y="424" font-size="13" fill="#1f2933">rings, watches,</text>
+    <text x="122" y="442" font-size="13" fill="#1f2933">bracelets, chains</text>
+    <text x="122" y="458" font-size="12" fill="#52606d">(metal conducts)</text>
+  </g>
+</svg>
