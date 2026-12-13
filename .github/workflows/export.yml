@@ -1,0 +1,42 @@
+name: Export e-manuals
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "manuals/**"
+      - ".github/workflows/export.yml"
+  workflow_dispatch:
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install LiaScript exporter
+        run: npm install -g @liascript/exporter
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: "1"
+      - name: Export every manual
+        run: |
+          mkdir -p dist/scorm dist/web
+          find manuals -name "*.md" ! -path "*/media/*" | while read -r file; do
+            dir=$(dirname "$file")
+            name=$(echo "${dir#manuals/}" | tr '/' '_')_$(basename "$file" .md)
+            echo "Exporting $file -> $name"
+            liaex -i "$file" -p "$dir" -f presets --moodle4 \
+                  --scorm-organization "Rwanda TVET Board" \
+                  -o "dist/scorm/$name"
+            liaex -i "$file" -p "$dir" -f web -o "dist/web/$name"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: emanuals-scorm
+          path: dist/scorm
+      - uses: actions/upload-artifact@v4
+        with:
+          name: emanuals-web-offline
+          path: dist/web
