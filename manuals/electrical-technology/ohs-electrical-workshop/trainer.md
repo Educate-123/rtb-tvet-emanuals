@@ -175,8 +175,9 @@ training and career. Emphasise **behaviour, not memorisation**: trainees must
 
 ### Facilitation tips
 
-* Fill in the **verified emergency number** in the trainee manual (section
-  4.1) and display it in the workshop.
+* Check that the emergency numbers in the trainee manual (section 4.1:
+  112 general emergency, 912 ambulance) are still current, and display
+  them in the workshop.
 * Recommend formal first-aid and CPR training — this module does not replace it.
 
 ### Answer key – Self-check 4
