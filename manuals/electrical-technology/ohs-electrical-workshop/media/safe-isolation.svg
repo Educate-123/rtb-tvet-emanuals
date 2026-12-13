@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Safe isolation in seven steps</title>
+<desc id="d">Seven steps in order: identify the circuit, switch off, lock and tag with your own padlock, prove the tester on a proving unit, test that the circuit is dead, prove the tester again, then start work.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#52606d"/></marker></defs>
+<rect width="800" height="440" fill="#ffffff"/>
+<text x="400" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2933">Safe isolation: never assume a circuit is dead. Prove it.</text>
+<rect x="25" y="55" width="165" height="145" rx="14" fill="#f7f9fa" stroke="#9aa5b1" stroke-width="1.5"/>
+<circle cx="47" cy="77" r="14" fill="#0f6b6b"/><text x="47" y="82" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">1</text>
+<rect x="73" y="91" width="64" height="54" rx="4" fill="#eceff1" stroke="#1f2933" stroke-width="2"/><rect x="80" y="103" width="10" height="26" rx="2" fill="#90a4ae"/><rect x="95" y="103" width="10" height="26" rx="2" fill="#90a4ae"/><rect x="110" y="103" width="10" height="26" rx="2" fill="#f9c400"/><rect x="125" y="103" width="10" height="26" rx="2" fill="#90a4ae"/><circle cx="137" cy="135" r="12" fill="#ffffff" fill-opacity="0.6" stroke="#0f6b6b" stroke-width="4"/><line x1="146" y1="144" x2="157" y2="155" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+<text x="107" y="175" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2933">IDENTIFY</text>
+<text x="107" y="192" text-anchor="middle" font-size="12" fill="#52606d">the correct circuit</text>
+<rect x="220" y="55" width="165" height="145" rx="14" fill="#f7f9fa" stroke="#9aa5b1" stroke-width="1.5"/>
+<circle cx="242" cy="77" r="14" fill="#0f6b6b"/><text x="242" y="82" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">2</text>
+<rect x="280" y="89" width="44" height="62" rx="6" fill="#eceff1" stroke="#1f2933" stroke-width="2"/>
+<rect x="293" y="121" width="18" height="24" rx="3" fill="#1f2933"/>
+<text x="302" y="111" text-anchor="middle" font-size="14" font-weight="bold" fill="#c62828">OFF</text>
+<text x="302" y="175" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2933">SWITCH OFF</text>
+<text x="302" y="192" text-anchor="middle" font-size="12" fill="#52606d">at the protective device</text>
+<rect x="415" y="55" width="165" height="145" rx="14" fill="#f7f9fa" stroke="#9aa5b1" stroke-width="1.5"/>
+<circle cx="437" cy="77" r="14" fill="#0f6b6b"/><text x="437" y="82" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">3</text>
+<path d="M467 119 V105 a14 14 0 0 1 28 0 V119" stroke="#1f2933" stroke-width="6" fill="none"/>
+<rect x="459" y="115" width="44" height="34" rx="5" fill="#c62828"/>
+<circle cx="481" cy="129" r="4" fill="#1f2933"/><rect x="479" y="131" width="4" height="9" fill="#1f2933"/>
+<line x1="503" y1="125" x2="509" y2="115" stroke="#52606d" stroke-width="2"/>
+<rect x="507" y="95" width="38" height="52" rx="3" fill="#fff3c4" stroke="#1f2933" stroke-width="2"/>
+<circle cx="526" cy="103" r="3" fill="#1f2933"/>
+<text x="526" y="121" text-anchor="middle" font-size="7" font-weight="bold" fill="#c62828">DO NOT</text>
+<text x="526" y="131" text-anchor="middle" font-size="7" font-weight="bold" fill="#c62828">SWITCH</text>
+<text x="526" y="141" text-anchor="middle" font-size="7" font-weight="bold" fill="#c62828">ON</text>
+<text x="497" y="175" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2933">LOCK + TAG</text>
+<text x="497" y="192" text-anchor="middle" font-size="12" fill="#52606d">your own padlock</text>
+<rect x="610" y="55" width="165" height="145" rx="14" fill="#fff8f0" stroke="#e65100" stroke-width="3"/>
+<circle cx="632" cy="77" r="14" fill="#0f6b6b"/><text x="632" y="82" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">4</text>
+<rect x="648" y="89" width="26" height="48" rx="6" fill="#37474f"/>
+<rect x="652" y="94" width="18" height="14" rx="2" fill="#e8f5e9"/>
+<text x="661" y="105" text-anchor="middle" font-size="9" font-weight="bold" fill="#2e7d32">OK</text>
+<line x1="655" y1="137" x2="650" y2="151" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<line x1="667" y1="137" x2="672" y2="151" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/><rect x="686" y="107" width="40" height="34" rx="5" fill="#fff3c4" stroke="#1f2933" stroke-width="2"/>
+<polygon points="708,112 699,126 705,126 701,137 714,121 707,121 711,112" fill="#1f2933"/>
+<circle cx="726" cy="103" r="10" fill="#2e7d32"/><path d="M721 103 l4 4 l7 -8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="692" y="175" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2933">PROVE TESTER</text>
+<text x="692" y="192" text-anchor="middle" font-size="12" fill="#52606d">on a proving unit</text>
+<rect x="40" y="250" width="165" height="145" rx="14" fill="#f7f9fa" stroke="#9aa5b1" stroke-width="1.5"/>
+<circle cx="62" cy="272" r="14" fill="#0f6b6b"/><text x="62" y="277" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">5</text>
+<rect x="109" y="280" width="26" height="48" rx="6" fill="#37474f"/>
+<rect x="113" y="285" width="18" height="14" rx="2" fill="#e8f5e9"/>
+<text x="122" y="296" text-anchor="middle" font-size="9" font-weight="bold" fill="#2e7d32">0 V</text>
+<line x1="116" y1="328" x2="111" y2="342" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<line x1="128" y1="328" x2="133" y2="342" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/><rect x="92" y="340" width="60" height="10" rx="3" fill="#90a4ae"/>
+<text x="122" y="370" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2933">TEST</text>
+<text x="122" y="387" text-anchor="middle" font-size="12" fill="#52606d">all conductors dead</text>
+<rect x="235" y="250" width="165" height="145" rx="14" fill="#fff8f0" stroke="#e65100" stroke-width="3"/>
+<circle cx="257" cy="272" r="14" fill="#0f6b6b"/><text x="257" y="277" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">6</text>
+<rect x="273" y="284" width="26" height="48" rx="6" fill="#37474f"/>
+<rect x="277" y="289" width="18" height="14" rx="2" fill="#e8f5e9"/>
+<text x="286" y="300" text-anchor="middle" font-size="9" font-weight="bold" fill="#2e7d32">OK</text>
+<line x1="280" y1="332" x2="275" y2="346" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<line x1="292" y1="332" x2="297" y2="346" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/><rect x="311" y="302" width="40" height="34" rx="5" fill="#fff3c4" stroke="#1f2933" stroke-width="2"/>
+<polygon points="333,307 324,321 330,321 326,332 339,316 332,316 336,307" fill="#1f2933"/>
+<circle cx="351" cy="298" r="10" fill="#2e7d32"/><path d="M346 298 l4 4 l7 -8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="317" y="370" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2933">PROVE TESTER</text>
+<text x="317" y="387" text-anchor="middle" font-size="12" fill="#52606d">again: still works?</text>
+<rect x="430" y="250" width="165" height="145" rx="14" fill="#e8f5e9" stroke="#2e7d32" stroke-width="3"/>
+<circle cx="452" cy="272" r="14" fill="#0f6b6b"/><text x="452" y="277" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">7</text>
+<circle cx="512" cy="316" r="28" fill="#2e7d32"/><path d="M499 316 l9 10 l18 -20" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="370" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2933">START WORK</text>
+<text x="512" y="387" text-anchor="middle" font-size="12" fill="#52606d">keep the key with you</text>
+<line x1="192" y1="127" x2="217" y2="127" stroke="#52606d" stroke-width="3" marker-end="url(#a)"/>
+<line x1="387" y1="127" x2="412" y2="127" stroke="#52606d" stroke-width="3" marker-end="url(#a)"/>
+<line x1="582" y1="127" x2="607" y2="127" stroke="#52606d" stroke-width="3" marker-end="url(#a)"/>
+<line x1="207" y1="322" x2="232" y2="322" stroke="#52606d" stroke-width="3" marker-end="url(#a)"/>
+<line x1="402" y1="322" x2="427" y2="322" stroke="#52606d" stroke-width="3" marker-end="url(#a)"/>
+<polyline points="692,202 692,222 122,222 122,246" fill="none" stroke="#52606d" stroke-width="3" marker-end="url(#a)"/>
+<rect x="630" y="262" width="150" height="120" rx="10" fill="#fff8f0" stroke="#e65100" stroke-width="2"/>
+<text x="705" y="284" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#bf360c">Steps 4 and 6</text>
+<text x="705" y="301" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#bf360c">are often</text>
+<text x="705" y="318" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#bf360c">forgotten.</text>
+<text x="705" y="335" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#bf360c">A broken tester can</text>
+<text x="705" y="352" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#bf360c">make a live circuit</text>
+<text x="705" y="369" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#bf360c">look dead.</text>
+<text x="400" y="428" text-anchor="middle" font-size="13" font-style="italic" fill="#52606d">Follow your workplace procedure and the applicable Rwandan regulations.</text>
+</svg>
