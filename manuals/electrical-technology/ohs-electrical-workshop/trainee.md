@@ -117,6 +117,11 @@ The cable is the same in both cases. What changes the risk is the situation and 
 > | above about 50 mA | Risk of heart fibrillation — can be fatal |
 >
 > *1 mA = one thousandth of an ampere.*
+>
+> *The risk depends on how long the current flows and its path through the
+> body, not only on its size. The reference standard for these effects is
+> IEC 60479-1; the subject-matter expert should confirm the values against
+> it during validation.*
 
     --{{4}}--
 A very small current is enough to be dangerous. This is why residual current devices are designed to switch off at around thirty milliamperes.
@@ -364,8 +369,16 @@ insulating material.
 needed, cool burns with clean water once the supply is off.
 
 {{6}}
-> 📞 **Emergency number:** [to be filled in by RTB — verify the current
-> official emergency and ambulance numbers in Rwanda]
+> 📞 **Emergency numbers in Rwanda**
+>
+> | Service | Number |
+> | ------- | ------ |
+> | General emergency | **112** |
+> | Ambulance | **912** |
+>
+> *Source: Government of Rwanda emergency numbers page (gov.rw/emergency),
+> checked December 2026. Numbers can change — RTB should re-check before
+> each validation and print run.*
 
     --{{1}}--
 The first rule is the hardest. Your instinct is to grab the person. Do not. Switch off first.
